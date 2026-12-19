@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5170ff">
+  <meta name="description" content="Install nitpick-cli or add Nitpick to your pull request workflow with a GitHub Action.">
+  <link rel="icon" type="image/png" href="NitPick%20transparent.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Get started — Nitpick</title>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Nitpick home"><img class="brand-mark" src="NitPick%20bigger%20(2).png" alt="">Nitpick</a>
+      <div class="nav-links">
+        <a href="features.html">Features</a>
+        <a href="setup.html" aria-current="page">Setup</a>
+        <a href="models.html">Models</a>
+      </div>
+      <a class="button small" href="https://www.npmjs.com/package/nitpick-cli">Get nitpick-cli <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="eyebrow">Two ways to review</div>
+        <h1>Bring Nitpick to your<br><span>pull requests and terminal.</span></h1>
+        <p>Run nitpick-cli locally or use the GitHub Action for pull requests. Azure-hosted Nitpick is coming, so hosted reviews will not need Gemini keys or a separate model-provider account.</p>
+      </div>
+    </section>
+
+    <aside class="announcement">
+      <div class="wrap announcement-inner">
+        <span class="announcement-tag">HOSTED NITPICK · COMING SOON</span>
+        <span>Skip Gemini setup for hosted reviews—Nitpick is moving to Azure.</span>
+      </div>
+    </aside>
+
+    <section class="page-content">
+      <div class="wrap">
+        <div class="detail-grid">
+          <article class="detail-card">
+            <div class="eyebrow">Option A · Local CLI</div>
+            <h3>Review code from your terminal</h3>
+            <p>Install globally or run with npx. The CLI can check uncommitted changes, compare branches, and run as a pre-push hook.</p>
+            <div class="code-card command-block">
+              <div class="code-head"><span>INSTALL GLOBALLY</span></div>
+              <pre>npm install -g nitpick-cli@v0.1.9
+nitpick
+nitpick -h</pre>
+            </div>
+            <p class="provider-note">Run <code>nitpick -h</code> to see the available usage options.</p>
+            <div class="code-card command-block">
+              <div class="code-head"><span>RUN WITHOUT INSTALLING</span></div>
+              <pre>npx nitpick-cli</pre>
+            </div>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">Option B · GitHub Action</div>
+            <h3>Review pull requests automatically</h3>
+            <p>The Action is <a href="https://github.com/NitpickCode/Nitpick"><code>NitpickCode/nitpick@v1</code></a> and its workflow file is <code>.github/workflows/nitpick.yml</code>. Usage is being updated; check the repository for current instructions.</p>
+            <div class="steps compact">
+              <div class="step"><div class="step-num">01</div><div><h3>Add the workflow</h3><p>Create the Nitpick workflow in your repository.</p></div></div>
+              <div class="step"><div class="step-num">02</div><div><h3>Follow the current Action instructions</h3><p>Usage is changing, so avoid relying on older setup examples.</p></div></div>
+              <div class="step"><div class="step-num">03</div><div><h3>Hosted reviews are on the way</h3><p>The upcoming Azure-hosted option removes the need to create a Gemini account or supply a Gemini API key.</p></div></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-content alt">
+      <div class="wrap">
+        <h2>What happens during a review?</h2>
+        <p class="lead">Nitpick waits for CI on the GitHub Action path, then checks the diff and the intent behind the proposed change. Its sticky status comment updates as the pull request changes.</p>
+        <div class="page-cta">
+          <div>
+            <h2>Want to run a model yourself?</h2>
+              <p>Local and self-managed runs support Gemini, cloud providers, and Ollama. Hosted Nitpick on Azure is coming soon.</p>
+          </div>
+          <a class="button" href="models.html">View model options <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="NitPick%20bigger%20(2).png" alt="">Nitpick</a>
+      <span>Open source. Human-reviewed. Noise-free by design.</span>
+      <div class="footer-links">
+        <a href="features.html">Features</a>
+        <a href="setup.html">Setup</a>
+        <a href="models.html">Models</a>
+        <a href="https://github.com/NitpickCode/Nitpick">GitHub</a>
+        <a href="https://github.com/NitpickCode/Nitpick/discussions">Discussions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

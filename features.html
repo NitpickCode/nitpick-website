@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#5170ff">
+  <meta name="description" content="Explore how Nitpick checks pull requests for genuine bugs, security issues, and goal completion while escalating risky changes.">
+  <link rel="icon" type="image/png" href="NitPick%20transparent.png">
+  <link rel="stylesheet" href="styles.css">
+  <title>Features — Nitpick</title>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="index.html" aria-label="Nitpick home"><img class="brand-mark" src="NitPick%20bigger%20(2).png" alt="">Nitpick</a>
+      <div class="nav-links">
+        <a href="features.html" aria-current="page">Features</a>
+        <a href="setup.html">Setup</a>
+        <a href="models.html">Models</a>
+      </div>
+      <a class="button small" href="setup.html">Get started <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="eyebrow">What makes a useful review</div>
+        <h1>Catch meaningful problems.<br><span>Leave the nitpicks out.</span></h1>
+        <p>Nitpick focuses its review on correctness, security, and whether a change does what it set out to do. When the evidence is uncertain or the risk is high, it asks for a human.</p>
+      </div>
+    </section>
+
+    <section class="page-content">
+      <div class="wrap">
+        <h2>Built for signal, not comment volume.</h2>
+        <p class="lead">Each part of a review is designed to help maintainers make a better merge decision—not to generate feedback for its own sake.</p>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <div class="eyebrow">01 · Correctness</div>
+            <h3>Find real bugs and security leaks</h3>
+            <p>Nitpick reads code diffs for behavior and security issues, while intentionally ignoring trivial style, naming, and formatting preferences.</p>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">02 · Intent</div>
+            <h3>Verify the change meets its goal</h3>
+            <p>It checks the linked closing issue when available, or uses the pull request title and description. An unclear or unmet goal is not approved.</p>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">03 · Confidence</div>
+            <h3>Score the review with the Sure-o-meter</h3>
+            <p>Every review gets a 0–100 score based on model confidence, change size, and risk. Large diffs and high-risk paths trigger a human review request.</p>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">04 · Less noise</div>
+            <h3>Keep one status comment up to date</h3>
+            <p>Nitpick updates its sticky pull request comment across pushes instead of adding a new status comment every time the branch changes.</p>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">05 · Fail closed</div>
+            <h3>Never approve a review it cannot trust</h3>
+            <p>Diffs are treated as untrusted input. Prompt injection attempts in code are high-severity findings. Diffs over 60,000 characters and unparseable replies are not approved.</p>
+          </article>
+          <article class="detail-card">
+            <div class="eyebrow">06 · Human oversight</div>
+            <h3>Escalate risk instead of guessing</h3>
+            <p>Workflows, permissions, migrations, large changes, and uncertain goals deserve attention from a person. Nitpick can surface those risks without pretending certainty.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-content alt">
+      <div class="wrap page-cta">
+        <div>
+          <h2>Make reviews part of your workflow.</h2>
+          <p>Use Nitpick in GitHub pull requests or run it locally with the CLI.</p>
+        </div>
+        <a class="button primary" href="setup.html">Explore setup <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <a class="brand" href="index.html"><img class="brand-mark" src="NitPick%20bigger%20(2).png" alt="">Nitpick</a>
+      <span>Open source. Human-reviewed. Noise-free by design.</span>
+      <div class="footer-links">
+        <a href="features.html">Features</a>
+        <a href="setup.html">Setup</a>
+        <a href="models.html">Models</a>
+        <a href="https://github.com/NitpickCode/Nitpick">GitHub</a>
+        <a href="https://github.com/NitpickCode/Nitpick/discussions">Discussions</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
